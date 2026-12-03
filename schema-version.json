@@ -1,0 +1,25 @@
+{
+  "appVersion": "1.0.0",
+  "buildNumber": 2,
+  "apkFile": "DoomFarm-v1.0.0-b2.apk",
+  "schemaVersion": 2,
+  "syncProtocolVersion": 1,
+  "storageKey": "__platform_db_v2__",
+  "updatedAt": "2026-12-04",
+  "changelog": [
+    {
+      "buildNumber": 1,
+      "appVersion": "1.0.0",
+      "schemaVersion": 2,
+      "date": "2026-12-04",
+      "notes": "Initial Android release APK with all-event notifications, cross-device sync, and responsive layout"
+    },
+    {
+      "buildNumber": 2,
+      "appVersion": "1.0.0",
+      "schemaVersion": 2,
+      "date": "2026-12-04",
+      "notes": "Centered compact modal popups, adaptive Android app icon matching user logo, schema version file, and numbered APK build"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "doomfarm",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "web": "npm run web -w @doomfarm/mobile --",
+    "start": "npm run start -w @doomfarm/mobile --",
+    "android": "npm run android -w @doomfarm/mobile --",
+    "ios": "npm run ios -w @doomfarm/mobile --",
+    "dev": "npm run dev -w @doomfarm/mobile --",
+    "build": "npm run build -w @doomfarm/mobile --",
+    "typecheck": "npm run typecheck -w @doomfarm/mobile --",
+    "test": "playwright test",
+    "notify": "npm run notify -w @doomfarm/backend"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/react": "~19.1.10",
+    "prettier": "^3.10.2",
+    "typescript": "~5.9.2"
+  }
+}

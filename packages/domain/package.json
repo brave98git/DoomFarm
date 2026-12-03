@@ -1,0 +1,10 @@
+{
+  "name": "@doomfarm/domain",
+  "version": "1.0.0",
+  "private": true,
+  "exports": {
+    "./data": "./src/data.js",
+    "./finance": "./src/finance.js",
+    "./types": "./src/types.ts"
+  }
+}

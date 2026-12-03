@@ -1,0 +1,13 @@
+{
+  "name": "@doomfarm/backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sync": "node src/sync-server.mjs",
+    "notify": "node src/workers/notify.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.89.0"
+  }
+}
