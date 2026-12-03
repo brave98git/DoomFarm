@@ -4,5 +4,10 @@ dist/
 .env
 .env.local
 *.log
+
+# Legacy pre-monorepo source and temporary conversion artifact
+/App.js
+/src/
+/apps/mobile/src/components/FinancialChart.tsx.new
 apps/backend/data/
 apps/mobile/android/
